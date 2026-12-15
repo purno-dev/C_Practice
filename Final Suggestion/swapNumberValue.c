@@ -5,7 +5,7 @@ void swap(int a, int b)
     int temp;
     a = b;
     b = temp;
-    printf("")
+    
 }
 
 int main()
