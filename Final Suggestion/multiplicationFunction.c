@@ -1,20 +1,19 @@
 #include <stdio.h>
 
-int mul(int a, int b)
+float mul(float a, float b)
 {
-    int res;
-    res=a*b;
+    float res;
+    res = a * b;
     return res;
 }
 
 int main()
 {
-    int fnum,snum;
-    printf("Enter first Number:");
-    scanf("%d",&fnum);
+    float fnum, snum;
+    printf("Enter first number:");
+    scanf("%f", &fnum);
     printf("Enter second Number:");
-    scanf("%d",&snum);
-    printf("%d X %d = %d",fnum,snum,mul(fnum,snum));
+    scanf("%f", &snum);
+    printf("%0.2f X %0.2f = %0.2f", fnum, snum, mul(fnum, snum));
     return 0;
-
 }
