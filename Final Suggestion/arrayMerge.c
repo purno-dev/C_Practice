@@ -8,7 +8,7 @@ int main()
     printf("Enter %d elements:\n", n1);
     for (int i = 0; i < n1; i++)
     {
-        printf("Element %d", i + 1);
+        printf("Element %d:", i + 1);
         scanf("%d", &a[i]);
     }
 
@@ -18,7 +18,7 @@ int main()
     printf("Enter %d elements:\n", n2);
     for (int i = 0; i < n2; i++)
     {
-        printf("Element %d", i + 1);
+        printf("Element %d:", i + 1);
         scanf("%d", &b[i]);
     }
 
@@ -34,9 +34,8 @@ int main()
         c[n1 + i] = b[i];
     }
 
-     for (int i = 0; i < n2+n1; i++)
+    for (int i = 0; i < n2 + n1; i++)
     {
-        printf("%d ",c[i]);
+        printf("%d ", c[i]);
     }
-
 }
